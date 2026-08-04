@@ -37,8 +37,7 @@
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" alt="Brain" width="25" /> <b>Problem Solving:</b> Catch me upsolving on <a href="https://codeforces.com/profile/gummybearansh">Codeforces</a> or <a href="https://www.leetcode.com/gummybearansh">LeetCode</a>.
 </p>
 <p>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" alt="High Voltage" width="20" /> <b>Fun Fact:</b> I use Neovim BTW... and using regex for HTML parsing is a cardinal sin I refuse to commit.
-</p>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" alt="High Voltage" width="20" /> <b>Fun Fact:</b> I use Neovim BTW...</p>
 
 ---
 
