@@ -1,0 +1,30 @@
+name: contribution snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#FF7A45&color_dots=#EDEDEA,#FFD9C7,#FFB08A,#FF8A57,#E85A1F
+            dist/snake-dark.svg?color_snake=#FF7A45&color_dots=#161618,#4A2416,#7A3418,#C24E1F,#FF7A45&color_background=#0A0A0B
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

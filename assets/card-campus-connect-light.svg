@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-label="Campus Connect">
+  <defs>
+    <style>.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif}.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+      .sweep{animation:sweep 6s ease-in-out infinite}
+      @keyframes sweep{0%,100%{opacity:.0}50%{opacity:1}}</style>
+    <linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#FF7A45" stop-opacity="0"/><stop offset=".5" stop-color="#FF7A45"/><stop offset="1" stop-color="#FF7A45" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="599" height="279" rx="16" fill="#FCFCFB" stroke="#E4E4E0"/>
+  <rect class="sweep" x="60" y="0" width="480" height="1.5" fill="url(#top)"/>
+  <text class="mono" x="32" y="48" font-size="13" letter-spacing="1.4" fill="#6B6B73"><tspan fill="#FF7A45">03</tspan>  /  REAL-TIME</text>
+  <circle cx="476" cy="44" r="5" fill="#F1E05A"/>
+  <text class="mono" x="568" y="49" font-size="13" text-anchor="end" fill="#6B6B73">JavaScript</text>
+  <text class="sans" x="30" y="100" font-size="32" font-weight="700" letter-spacing="-1" fill="#0A0A0B">Campus Connect</text>
+  <text class="mono" x="568" y="98" font-size="14" text-anchor="end" fill="#FF7A45">1k+ calls day 1</text>
+  <text class="sans" x="32" y="142" font-size="18" fill="#6B6B73">Anonymous campus video chat. WebRTC through a</text><text class="sans" x="32" y="169" font-size="18" fill="#6B6B73">custom coTURN relay on EC2 to punch campus NATs.</text>
+  <rect x="32" y="216" width="81" height="30" rx="8" fill="#F1F1EE" stroke="#E4E4E0"/><text class="mono" x="73" y="236" font-size="13" text-anchor="middle" fill="#0A0A0B">Next.js</text><rect x="121.39999999999999" y="216" width="73" height="30" rx="8" fill="#F1F1EE" stroke="#E4E4E0"/><text class="mono" x="158" y="236" font-size="13" text-anchor="middle" fill="#0A0A0B">WebRTC</text><rect x="202.59999999999997" y="216" width="98" height="30" rx="8" fill="#F1F1EE" stroke="#E4E4E0"/><text class="mono" x="251" y="236" font-size="13" text-anchor="middle" fill="#0A0A0B">Socket.io</text><rect x="308.4" y="216" width="81" height="30" rx="8" fill="#F1F1EE" stroke="#E4E4E0"/><text class="mono" x="349" y="236" font-size="13" text-anchor="middle" fill="#0A0A0B">AWS EC2</text>
+</svg>
